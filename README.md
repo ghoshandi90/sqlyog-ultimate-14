@@ -1,0 +1,3 @@
+# Sqlyog Ultimate 14
+
+Notes and install instructions for Windows.
